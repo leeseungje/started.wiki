@@ -1,5 +1,3 @@
-# 초기 세팅 방법 2016-02-28 Study
-
 ## 1. Git
 1. 설치 [Git Download](https://git-scm.com/downloads)
 2. Git shell 실행<br>
