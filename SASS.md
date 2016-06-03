@@ -44,6 +44,8 @@ CSS를 더욱 쉽게 구조화 시키는 것 - 궁극적인 목적은 CSS 결함
 * $ sass --watch common.scss:common.css  입력 (이렇게 입력 하면 크롬에서 scoursmap 이라는 주석 때문에 오류가 생긴다.)
 * sourcemap 비활성 $ sass --watch common.scss:common.css --sourcemap=none
 * 실시간으로 파일 변환 가능
+* 축약 sass -w common.scss:common.css --sourcemap=none
+* sass --watch --style(축약 -t) compact(nested, extended, compact 선택 가능) common.scss:common.css --sourcemap=none
 
 ## gulp.watch 실행
 
